@@ -1,20 +1,20 @@
 {
-  "name": "qstash",
-  "package": "qstash",
-  "version": "1.0.0",
-  "title": "مكتبة qstash — مكتبة qstash للغة APL للغة APL",
-  "description": "مكتبة qstash للغة APL. كلمات عربية للغة APL تلف حزمة qstash.",
-  "entry": "qstash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qstash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qstash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qstash"
+ "name": "qstash",
+ "package": "qstash",
+ "version": "1.0.0",
+ "title": "مكتبة qstash للغة APL",
+ "description": "مكتبة qstash للغة APL. كلمات عربية للغة APL تلف حزمة qstash.",
+ "entry": "qstash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qstash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qstash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qstash"
 }
